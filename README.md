@@ -61,7 +61,7 @@ To run the application locally:
 
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/rajeshxdatascience/Data-Driven-Real-Estate-Valuation-Recommendation-Engine.git](https://github.com/rajeshxdatascience/Data-Driven-Real-Estate-Valuation-Recommendation-Engine.git)
+   git clone [https://github.com/Saif7033/Data-Driven-Real-Estate-Valuation-Recommendation-Engine2.git](https://github.com/rajeshxdatascience/Data-Driven-Real-Estate-Valuation-Recommendation-Engine.git)
 2. Install dependencies:
    ```bash
    pip install -r requirements.txt
@@ -69,4 +69,4 @@ To run the application locally:
    ```bash
    streamlit run Home.py
 
-## Developed by Rajesh | Data Science Portfolio 2026
+## Developed by Saif | Data Science Portfolio 2026
