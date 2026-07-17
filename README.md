@@ -2,7 +2,7 @@
 
 ### Project Links
 * **Live Application:** [View Streamlit App](http://65.2.172.23/)
-* **Developer Profile:** [LinkedIn](https://www.linkedin.com/in/rajeshxdatascience/)
+* **Developer Profile:** [LinkedIn](https://www.linkedin.com/in/saifalam7033/)
 
 ---
 
