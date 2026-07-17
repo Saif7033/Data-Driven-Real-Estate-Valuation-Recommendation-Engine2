@@ -174,7 +174,7 @@ with footer_col1:
 
 with footer_col2:
     # Yahan apni LinkedIn URL daalein
-    linkedin_url = "https://www.linkedin.com/in/rajeshxdatascience/" 
+    linkedin_url = "https://www.linkedin.com/in/saifalam7033/" 
     
     st.markdown(f"""
         <div style="text-align: center;">
